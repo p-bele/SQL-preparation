@@ -11,6 +11,7 @@ GROUP BY s.store_id, s.store_name
 ORDER BY total_electronics_revenue DESC;
 
 
+-- Mental Model: Filtering the right table inside the ON clause is logically identical to pre-filtering the right table in a CTE before joining.
 /*
 WITH electronics_sales AS (
   SELECT *
