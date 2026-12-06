@@ -4,7 +4,7 @@ FROM emails e
 WHERE EXISTS (SELECT 1 FROM texts t 
               WHERE e.email_id= t.email_id
               AND t.signup_action='Confirmed'
-              AND t.action_date::DATE-e.signup_date::DATE=1) 
+              AND t.action_date::DATE-e.signup_date::DATE=1)   --t.action_date = e.signup_date + INTERVAL '1 day'
               
 -- SELECT DISTINCT 
 --   e.user_id
